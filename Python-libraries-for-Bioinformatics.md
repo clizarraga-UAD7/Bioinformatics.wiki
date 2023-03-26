@@ -28,6 +28,9 @@ There are several popular Python libraries for [bioinformatics](https://en.wikip
 
 ***
 
+### Deep Learning Libraries
+
+* [Selene](https://selene.flatironinstitute.org/master/): Selene is a PyTorch-based deep learning library for sequence-level data. ([Reference paper](https://www.nature.com/articles/s41592-019-0360-8))
 
 ***
 
