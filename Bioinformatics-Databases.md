@@ -36,6 +36,12 @@ There are several major cancer-focused databases that are commonly used by resea
 
 * [Genomic Data Commons (GDC)](https://gdc.cancer.gov/): The GDC is a data portal that provides access to genomic and clinical data from TCGA and other cancer research projects. It includes data from more than 50 cancer types and is a valuable resource for researchers studying cancer genomics.
 
+* [ICGC (International Cancer Genome Consortium)](https://dcc.icgc.org/): The ICGC Data Portal provides many tools for visualizing, querying, and downloading cancer data, which is released on a quarterly schedule.
+
+* [CSDC (Collaborative Data Service Core)](https://moffitt.org/research-science/shared-resources/collaborative-data-services/): The Collaborative Data Services Core (CDSC) is expressly designed to facilitate research use of patient data, leveraging Moffitt Cancer Analytics Platform (MCAP), a cloud-based ecosystem of services and technologies that provides access to high-quality data and novel insights derived from those data for use in clinical and operational decision making, cancer research and care delivery. MCAP contains data on more than 680,000 cancer patients.
+
+* [ENCODE (The Encyclopedia of DNA Elements)](https://www.genome.gov/Funded-Programs-Projects/ENCODE-Project-ENCyclopedia-Of-DNA-Elements): ENCODE is a public research consortium aimed at identifying all functional elements in the human and mouse genomes.
+
 * [Cancer Cell Line Encyclopedia (CCLE)](https://sites.broadinstitute.org/ccle/): The CCLE is a database that contains genomic data for over 1,000 cancer cell lines, representing a wide range of cancer types. It is a valuable resource for researchers studying cancer biology and drug discovery.
 
 * [CancerSEEK](https://www.nih.gov/news-events/nih-research-matters/blood-test-detects-several-cancer-types): CancerSEEK is a blood test that can detect multiple types of cancer by analyzing the presence of certain proteins and genetic mutations. It is based on data from TCGA and other cancer research projects and has the potential to revolutionize cancer screening and early detection.
