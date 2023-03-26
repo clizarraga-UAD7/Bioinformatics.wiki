@@ -20,6 +20,26 @@ Overall, data science has had a profound impact on the field of bioinformatics, 
 
 ***
 
+## Impact of Machine Learning in Bioinformatics
+
+Machine learning has become an essential tool for bioinformatics, enabling researchers to analyze large-scale biological data sets and extract insights and predictions. Here are some of the main machine-learning topics in bioinformatics:
+
+* [Predictive modeling](https://en.wikipedia.org/wiki/Predictive_modelling): Predictive modeling involves training machine learning algorithms to make predictions or classifications based on input data. In bioinformatics, predictive modeling is used to predict protein structure and function, identify disease-causing genetic mutations, and predict drug-target interactions.
+
+* [Feature selection and extraction](https://en.wikipedia.org/wiki/Feature_selection): In bioinformatics, high-dimensional data sets are common, which can make it challenging to identify the most relevant features for analysis. Feature selection and extraction are techniques used to identify the most important variables or features in a data set, reducing the dimensionality and improving model accuracy.
+
+* [Clustering](https://en.wikipedia.org/wiki/Cluster_analysis) and [dimensionality reduction](https://en.wikipedia.org/wiki/Dimensionality_reduction): Clustering and dimensionality reduction are techniques used to group similar data points together or reduce the number of variables in a data set. In bioinformatics, these techniques can be used to identify patterns and relationships in genomic data, such as identifying clusters of genes that are co-regulated or identifying subtypes of cancer.
+
+* [Deep learning](https://en.wikipedia.org/wiki/Deep_learning): Deep learning is a subset of machine learning that involves training artificial neural networks to learn patterns in data. In bioinformatics, deep learning is used to predict protein structure and function, identify genomic variants associated with disease, and predict drug efficacy.
+
+* [Transfer learning](https://en.wikipedia.org/wiki/Transfer_learning): Transfer learning is a technique used to apply knowledge learned from one domain to another. In bioinformatics, transfer learning can be used to transfer knowledge from one type of genomic data, such as DNA sequencing data, to another, such as RNA sequencing data.
+
+* [Interpretability and explainability](https://en.wikipedia.org/wiki/Explainable_artificial_intelligence): As machine learning models become more complex, it can be challenging to understand how they arrive at their predictions. Interpretability and explainability techniques are used to make machine learning models more transparent, enabling researchers to understand how they make predictions and identify potential biases or limitations.
+
+Overall, machine learning has become an essential tool in bioinformatics, enabling researchers to analyze and interpret large-scale genomic data sets and make predictions about protein structure and function, disease susceptibility, and drug efficacy.
+
+***
+
 * [Python libraries for Bioinformatics](https://github.com/clizarraga-UAD7/Bioinformatics/wiki/Python-libraries-for-Bioinformatics)
 
 * [Deep Learning Examples](https://github.com/clizarraga-UAD7/Bioinformatics/wiki/Deep-Learning-Examples)
