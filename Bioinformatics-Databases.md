@@ -3,7 +3,7 @@
 
 ***
 
-
+## Main Bioinformatics databases
 There are several research bioinformatics databases that are widely used in the field. Here are some of the most important ones:
 
 * [NCBI (National Center for Biotechnology Information) databases](https://www.ncbi.nlm.nih.gov/): The NCBI houses a series of databases relevant to [biotechnology](https://en.wikipedia.org/wiki/Biotechnology) and [biomedicine](https://en.wikipedia.org/wiki/Biomedicine) and is an important resource for bioinformatics tools and services. Major databases include [GenBank](https://en.wikipedia.org/wiki/GenBank) for DNA sequences and [PubMed](https://en.wikipedia.org/wiki/PubMed), a bibliographic database for biomedical literature. Other databases include the [NCBI Epigenomics](https://en.wikipedia.org/wiki/NCBI_Epigenomics) database.
@@ -28,6 +28,21 @@ These databases are important resources for researchers in bioinformatics and re
 
 *** 
 
+## Main cancer research databases
+
+There are several major cancer-focused databases that are commonly used by researchers and healthcare professionals. These databases provide valuable information on the genetic, molecular, and clinical characteristics of cancer, and can help advance our understanding of the disease and its treatment. Some of the most widely used cancer databases include:
+
+* [The Cancer Genome Atlas (TCGA)](https://www.cancer.gov/ccg/research/genome-sequencing/tcga): [TCGA](https://en.wikipedia.org/wiki/The_Cancer_Genome_Atlas) is a comprehensive database that contains genomic and clinical data for over 30 cancer types, representing more than 11,000 patients. It provides a wealth of information on the genetic and molecular changes that occur in cancer cells and has led to the identification of new targets for cancer therapy.
+
+* [Genomic Data Commons (GDC)](https://gdc.cancer.gov/): The GDC is a data portal that provides access to genomic and clinical data from TCGA and other cancer research projects. It includes data from more than 50 cancer types and is a valuable resource for researchers studying cancer genomics.
+
+* [Cancer Cell Line Encyclopedia (CCLE)](https://sites.broadinstitute.org/ccle/): The CCLE is a database that contains genomic data for over 1,000 cancer cell lines, representing a wide range of cancer types. It is a valuable resource for researchers studying cancer biology and drug discovery.
+
+* [CancerSEEK](https://www.nih.gov/news-events/nih-research-matters/blood-test-detects-several-cancer-types): CancerSEEK is a blood test that can detect multiple types of cancer by analyzing the presence of certain proteins and genetic mutations. It is based on data from TCGA and other cancer research projects and has the potential to revolutionize cancer screening and early detection.
+
+* [ClinicalTrials.gov](https://clinicaltrials.gov/): ClinicalTrials.gov is a database of clinical trials that is maintained by the National Institutes of Health. It includes information on over 350,000 clinical trials, many of which are focused on cancer treatment and prevention.
+
+These databases are constantly evolving and being updated with new data, making them valuable resources for cancer researchers and healthcare professionals.
 
 ***
 
