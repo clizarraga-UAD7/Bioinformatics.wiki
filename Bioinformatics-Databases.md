@@ -56,7 +56,7 @@ These databases are constantly evolving and being updated with new data, making 
 * [Administrative Data for Research and Improvement](https://www.acf.hhs.gov/opre/topic/administrative-data-research-and-improvement). [HHS.gov](https://www.hhs.gov/)
 [U.S. Department of Health & Human Services](https://www.hhs.gov/).
 
-##Other resources
+## Other resources
 
 * [2023 NIH Data Management and Sharing Policy](https://oir.nih.gov/sourcebook/intramural-program-oversight/intramural-data-sharing/2023-nih-data-management-sharing-policy). NIH. 
 
