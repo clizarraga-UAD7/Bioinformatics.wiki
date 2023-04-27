@@ -18,7 +18,7 @@
 
 ### Tutorials
 
-* [The Microbes around us](https://github.com/clizarraga-UAD7/Bioinformatics/blob/main/Data_Science_Microbiome_post_FOSS_2023.pdf). Nicole Jimenez, PhD. College of Medicine - Phoenix. University of Arizona. 
+* [**The Microbes around us**](https://github.com/clizarraga-UAD7/Bioinformatics/blob/main/Data_Science_Microbiome_post_FOSS_2023.pdf). Nicole Jimenez, PhD. College of Medicine - Phoenix. University of Arizona. 
 * [Microbiome Analysis using microbiome in R](https://rpubs.com/nabiilahardini/microbiome). Nabiilah Ardini Fauziyyah.  
 * [@astrobiomike Genomics](https://astrobiomike.github.io/genomics/)
 
