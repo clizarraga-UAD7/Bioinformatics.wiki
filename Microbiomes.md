@@ -7,17 +7,18 @@
 * [NIH Human Microbiome Project](https://www.hmpdacc.org/).
 * [MIT Center for Biome Informatics and Therapeutics](https://microbiome.mit.edu/)
 * [MicrobiomeDB](https://microbiomedb.org/mbio/app)
-* 
 
 ### Tutorials
 
-* [The Microbes around us](https://uadatascience.slack.com/files/U03TH0VGS91/F05548PA52S/data_science_microbiome_post_foss_2023.pptx). Nicole Jimenez, PhD. College of Medicine - Phoenix. University of Arizona. 
+* [The Microbes around us](https://github.com/clizarraga-UAD7/Bioinformatics/blob/main/Data_Science_Microbiome_post_FOSS_2023.pdf). Nicole Jimenez, PhD. College of Medicine - Phoenix. University of Arizona. 
 * [Microbiome Analysis using microbiome in R](https://rpubs.com/nabiilahardini/microbiome). Nabiilah Ardini Fauziyyah.  
 * [@astrobiomike Genomics](https://astrobiomike.github.io/genomics/)
 
 ### Software tools
 
 * [Qiita II](https://qiita.ucsd.edu/static/doc/html/index.html#)
+* [Tools for Analysis of the Microbiome](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7598837/). Jessica Galloway-Peña and Blake Hanson. Dig Dis Sci. 2020 Mar; 65(3): 674–685.
+* [@astrobiomike (Unix / R / Amplicon Analysis / Genomics)](https://astrobiomike.github.io/all_tutorials/)
 
 ***
 
