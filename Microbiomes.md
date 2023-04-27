@@ -4,9 +4,11 @@
 ****
 ### General Resources
 
+* [National Center for Biotechnology Information (NCBI)](https://www.ncbi.nlm.nih.gov/)
 * [NIH Human Microbiome Project](https://www.hmpdacc.org/).
 * [MIT Center for Biome Informatics and Therapeutics](https://microbiome.mit.edu/)
 * [MicrobiomeDB](https://microbiomedb.org/mbio/app)
+* [EMBL's European Bioinformatics Institute](https://www.ebi.ac.uk/)
 
 ### Tutorials
 
