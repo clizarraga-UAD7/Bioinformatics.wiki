@@ -24,11 +24,11 @@
 
 ### Software tools
 
-* [mothur, tool for analyzing 16S rRNA gene sequences](https://mothur.org/)
+* [mothur](https://mothur.org/), tool for analyzing 16S rRNA gene sequences.
 * [PICRUSt (pronounced “pie crust”)](https://picrust.github.io/picrust/), software package designed to predict metagenome functional content from marker gene (e.g., 16S rRNA) surveys and full genomes.
 * [QIIME 2](https://qiime2.org/), next-generation microbiome bioinformatics platform.
 * [Qiita](https://qiita.ucsd.edu/) | [Qiita II](https://qiita.ucsd.edu/static/doc/html/index.html#).
-* [RDP, Bacterial and Archaeal 16S rRNA sequences, and Fungal 28S rRNA sequences](http://rdp.cme.msu.edu/).
+* [RDP](http://rdp.cme.msu.edu/), Bacterial and Archaeal 16S rRNA sequences, and Fungal 28S rRNA sequences.
 * [STAMP](https://beikolab.cs.dal.ca/software/STAMP), software package for analyzing taxonomic or metabolic profiles.
 * [Tools for Analysis of the Microbiome](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7598837/). Jessica Galloway-Peña and Blake Hanson. Dig Dis Sci. 2020 Mar; 65(3): 674–685.
 * [@astrobiomike (Unix / R / Amplicon Analysis / Genomics)](https://astrobiomike.github.io/all_tutorials/)
