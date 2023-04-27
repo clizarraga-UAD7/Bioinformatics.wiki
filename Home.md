@@ -49,6 +49,12 @@ Overall, machine learning has become an essential tool in bioinformatics, enabli
 
 * [Genomics Cancer Research](https://github.com/clizarraga-UAD7/Bioinformatics/wiki/Genomics-Cancer-Research)
 
+
+***
+
+## Tutorials
+
+* [@astrobiomike tutorials (Unix / R / Amplicon Analysis / Genomics)](https://astrobiomike.github.io/all_tutorials/)
 ***
 
 Created: 03-25-2023 (C. Lizárraga); Updated: 03-25-2023 (C. Lizárraga).
