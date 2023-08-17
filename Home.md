@@ -67,7 +67,7 @@ Overall, machine learning has become an essential tool in bioinformatics, enabli
 * [@astrobiomike tutorials (Unix / R / Amplicon Analysis / Genomics)](https://astrobiomike.github.io/all_tutorials/)
 ***
 
-Created: 03-25-2023; Updated: 03-25-2023.
+Created: 03-25-2023; Updated: 08-15-2023.
 
 Carlos Lizárraga, [Data Lab](https://github.com/clizarraga-UAD7/DataScienceLab/wiki), Data Science Institute, University of Arizona. 
 
