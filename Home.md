@@ -52,6 +52,15 @@ Overall, machine learning has become an essential tool in bioinformatics, enabli
 
 
 ***
+## Github Awesome Lists
+
+* [Bioinformatics](https://awesomelists.top/#/danielecook/Awesome-Bioinformatics)
+* [Biological Visualizations](https://awesomelists.top/#/keller-mark/awesome-biological-visualizations)
+* [Cheminformatics](https://awesomelists.top/#/hsiaoyi0504/awesome-cheminformatics)
+* [Computational Biology](https://awesomelists.top/#/inoue0426/awesome-computational-biology)
+* [LaTeX](https://github.com/egeerardyn/awesome-LaTeX/#readme)
+* [Scientific Computing](https://awesomelists.top/#/nschloe/awesome-scientific-computing)
+* [Scientific Writing](https://awesomelists.top/#/writing-resources/awesome-scientific-writing)
 
 ## Tutorials
 
