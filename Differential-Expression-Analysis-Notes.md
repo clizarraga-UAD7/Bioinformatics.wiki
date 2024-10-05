@@ -108,3 +108,10 @@ install.packages("DESeq2")
 install.packages("pheatmap")
 install.packages("EnhancedVolcano")
 ```
+
+### 4. Additional Topics
+
+* Normalization methods (e.g., UQ, RPKM, TPM)
+* Batch effect correction
+* Gene set enrichment analysis
+* RNA-Seq data quality control
