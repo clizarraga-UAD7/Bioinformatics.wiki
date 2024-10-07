@@ -117,7 +117,7 @@ install.packages("EnhancedVolcano")
 * Gene set enrichment analysis
 * RNA-Seq data quality control
 
-### 5. ## Best Practices for RNA-Seq Data Analysis
+### 5. Best Practices for RNA-Seq Data Analysis
 
 
 #### 5.1 Experimental Design:
