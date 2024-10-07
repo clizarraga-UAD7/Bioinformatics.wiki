@@ -1,5 +1,6 @@
 ## Supplementary Notes
 
+
 ### 1. Introduction to Differential Expression Analysis
 
 #### What is Differential Expression Analysis?
@@ -115,3 +116,67 @@ install.packages("EnhancedVolcano")
 * Batch effect correction
 * Gene set enrichment analysis
 * RNA-Seq data quality control
+
+### 5. ## Best Practices for RNA-Seq Data Analysis
+
+
+#### 5.1 Experimental Design:
+
+- **Planning and Execution:**
+    - **Library Type:** Choose between poly(A) selection for samples with high mRNA integrity or ribosomal depletion for those with lower mRNA quality or bacterial samples, based on the organism and sample type.
+    - **Strand Preservation:** Use strand-specific protocols, like the dUTP method, to retain strand information, crucial for analyzing antisense or overlapping transcripts.
+    - **Sequencing Depth and Type:** Select sequencing depth and read type (single-end or paired-end) based on analysis goals. Short single-end reads are sufficient for studying gene expression in well-annotated organisms, while longer paired-end reads are better for poorly annotated transcriptomes.
+    - **Replication:** Include sufficient biological replicates to account for variability and enable statistically sound differential expression analysis.
+    - **Batch Effects:** Minimize batch effects by randomizing sample processing, including controls, and managing sequencing runs carefully. Consider using exogenous reference transcripts ("spike-ins") for quality control and library-size normalization.
+- **Factors Influencing Replicate Number:**
+    - **Measurement Variability (Technical and Biological):** Minimize technical noise from RNA extraction and library preparation through robust procedures. Biological variability is inherent to the experimental system and harder to control.
+    - **Effect Size:** Larger effect sizes require fewer replicates to achieve statistical significance.
+    - **Desired Power:** Higher desired power necessitates more replicates.
+    - **Sequencing Depth:** Increasing sequencing depth can improve statistical power for lowly expressed genes, but there's a point where increasing replicates becomes more beneficial.
+
+#### 5.2 Data Analysis Steps:
+
+- **Quality Control:**
+    - **Raw Reads:** Analyze sequence quality, GC content, adapter presence, overrepresented k-mers, and duplicated reads using tools like FastQC or NGSQC to identify sequencing errors, PCR artifacts, or contamination.
+    - **Read Alignment:** Assess the percentage of mapped reads, uniformity of read coverage, and mapped strand distribution using tools such as Picard, RSeQC, or Qualimap.
+    - **Quantification:** Check for GC content and gene length biases in the calculated transcript expression values. Analyze the biotype composition to evaluate the RNA purification step.
+    - **Reproducibility:** Evaluate technical and biological replicate reproducibility. Use PCA to ensure biological replicates of the same condition cluster together.
+- **Transcript Identification:**
+    - **Reference Genome Available:** Map reads to either the genome (allowing novel transcript discovery) or transcriptome (focusing on quantification).
+    - **Reference Genome Unavailable:** Assemble reads de novo into contigs, treating these as the transcriptome for subsequent read mapping and quantification.
+- **Transcript Quantification:**
+    - **Read Counting:** Use tools like HTSeq-count or featureCounts to aggregate raw counts of mapped reads.
+    - **Normalization:** Use methods like RPKM, FPKM, TPM, TMM, DESeq, or UpperQuartile to account for sequencing depth, transcript length, and other biases.
+    - **Transcript-Level Estimation:** Use algorithms such as Cufflinks, RSEM, eXpress, Sailfish, or kallisto to estimate transcript-level expression, especially with related transcripts sharing reads.
+- **Differential Gene Expression Analysis:**
+    - **Normalization:** Normalize gene expression values to adjust for sequencing depth and other biases before comparing across samples. This can be done using methods like TMM, DESeq, or UpperQuartile.
+    - **Statistical Modeling:** Use statistical models based on discrete probability distributions (like negative binomial used in DESeq2 and edgeR) or data transformation methods to identify differentially expressed genes. Consider factors such as transcript length changes, GC content, and batch effects during analysis.
+    - **Software Packages:** Use packages like DESeq2, edgeR, baySeq, EBSeq, or NOISeq to perform differential expression analysis. Choose based on study design, sample size, and data distribution.
+
+#### 5.3 Additional Analyses:
+
+- **Alternative Splicing Analysis:** Use algorithms like CuffDiff2 or rSeqDiff to detect changes in expression of transcript isoforms from the same gene. Consider the limitations of short-read sequencing for accurate isoform-level identification.
+- **Visualization:** Visualize RNA-seq data using genome browsers (UCSC browser, IGV, Genome Maps), specialized tools like RNAseqViewer for comparing multiple samples, and software with built-in visualization functions (DESeq2, DEXseq).
+- **Functional Profiling:** Characterize functions or pathways enriched in differentially expressed genes using tools like GOseq, GSVA, or SeqGSEA that account for RNA-seq biases. Use resources like Gene Ontology, Bioconductor, DAVID, or Babelomics for functional annotation.
+- **Integration with Other Data Types:** Integrate RNA-seq data with other genomic data (DNA sequencing, DNA methylation, chromatin features, miRNA data) to gain deeper insights into gene regulation and molecular mechanisms. Use appropriate tools and databases for each data type and consider the challenges in integrating different datasets.
+
+#### 5.4 Emerging Trends:
+
+- **Single-Cell RNA-Seq:** Analyze gene expression at the single-cell level to identify new cell types, study gene expression variability, and explore cellular heterogeneity. Use protocols, data analysis pipelines, and tools (Smart-seq, Monocle, RSEM) designed for scRNA-seq data.
+- **Long-Read Sequencing:** Use long-read sequencing technologies like PacBio SMRT and Oxford Nanopore to overcome limitations of short-read sequencing in accurately reconstructing full-length transcripts, especially in complex transcriptomes. Combine long-read sequencing with short-read RNA-seq data to leverage the advantages of both technologies.
+
+***
+
+Created: 07/18/2024 (C. Lizárraga)
+
+Updated: 09/22/2024 (C. Lizárraga)
+
+[DataLab](https://www.datascience.arizona.edu/education/uarizona-data-lab), Data Science Institute,
+University of Arizona. 
+
+
+<img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="128">  [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+
+[<img src="https://datascience.arizona.edu/sites/default/files/Data%20Science%20Institute_Webheader%20%281%29.svg" width="256">](https://datascience.arizona.edu)
+
+
