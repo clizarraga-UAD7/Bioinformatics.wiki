@@ -112,6 +112,8 @@ install.packages("EnhancedVolcano")
 
 ### 4. Additional Topics
 
+* [Volcano Plots](https://www.htgmolecular.com/blog/2022-08-25/understanding-volcano-plots)
+* [fastqc](https://www.bioinformatics.babraham.ac.uk/projects/fastqc/) | [2](https://www.bioinformatics.babraham.ac.uk/projects/fastqc/Help/3%20Analysis%20Modules/2%20Per%20Base%20Sequence%20Quality.html)
 * Normalization methods (e.g., UQ, RPKM, TPM)
 * Batch effect correction
 * Gene set enrichment analysis
